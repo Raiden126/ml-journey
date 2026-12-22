@@ -1,65 +1,38 @@
-# ml-journey 🚀
+# ml-journey
 
-My 16-week journey from full-stack developer (MERN, NestJS, Next.js) to AI/GenAI engineer.
-Everything here is built in public: notebooks, projects, and what I got wrong along the way.
+A public record of my transition from full-stack development (MERN, NestJS, Next.js) to applied AI and machine learning engineering.
 
-**Started:** Dec 14, 2026 · **Target:** job-ready by Apr 4, 2027
-**Schedule:** weekdays 6:30-8:30 am, Saturday project block, Sunday review
+I learn by building: every topic gets hands-on notebooks and code, not just notes. Early chapters cover Python for data, NumPy, Pandas and statistics. Later ones move into machine learning, deep learning, and LLM applications such as RAG and agents.
 
-## Roadmap
+## How this repo works
 
-| Weeks | Focus | Status |
-|---|---|---|
-| 1 | Python, NumPy, Pandas, stats | 🔄 In progress |
-| 2-4 | ML fundamentals, evaluation, feature engineering | ⬜ |
-| 5 | Project 1: ML model + FastAPI + Next.js | ⬜ |
-| 6 | Buffer + SQL | ⬜ |
-| 7-9 | PyTorch, deep learning, Transformers | ⬜ |
-| 10-12 | LLMs: RAG, agents, evals | ⬜ |
-| 13-15 | Project 2: deployed RAG/agent app | ⬜ |
-| 16 | Resume, interview prep, applications | ⬜ |
+- Each chapter folder holds the notebooks and datasets for one topic.
+- Notebooks are written to be re-run top to bottom.
+- Larger end-to-end projects get their own README with setup steps and a demo.
 
-## Repo structure
+## Setup
 
-```
-ml-journey/
-├── week-01-python-numpy-pandas/
-├── week-02-ml-basics/
-├── projects/
-│   ├── project-1-ml-api/
-│   └── project-2-rag-app/
-├── notes/
-├── requirements.txt
-└── README.md
-```
-
-## Projects
-
-| Project | Stack | Links |
-|---|---|---|
-| Project 1: ML model API | scikit-learn, FastAPI, Next.js, Docker | _coming soon_ |
-| Project 2: RAG / agent app | LLM API, vector DB, Next.js, Nest/FastAPI | _coming soon_ |
-
-## Learning log
-
-- **Week 1:** _in progress_
-
-## Run locally
+Requires Python 3.11+.
 
 ```bash
 git clone https://github.com/Raiden126/ml-journey.git
 cd ml-journey
 python -m venv .venv
-.venv\Scripts\activate     # Mac / Linux: source .venv/bin/activate
+
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
+# macOS / Linux
+source .venv/bin/activate
+
 pip install -r requirements.txt
 jupyter notebook
 ```
 
-## Tools
+## Tech
 
-Python · NumPy · Pandas · scikit-learn · Jupyter · (PyTorch, Hugging Face, FastAPI to come)
+Python, NumPy, Pandas, Matplotlib, Seaborn, scikit-learn, Jupyter. PyTorch, Hugging Face and FastAPI will be added as I get to them.
 
-## About me
+## About
 
-Full-stack developer with 3 years of experience, moving into applied AI.
+I'm a full-stack developer with 3+ years of experience, building toward AI engineering roles. This repo is where I do that work in the open.
 📫 [LinkedIn](https://www.linkedin.com/in/guddu-shakar-paul/) · 🐙 [GitHub](https://github.com/Raiden126)
